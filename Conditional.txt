@@ -1,0 +1,128 @@
+TIP: When coding, sometimes you may only want to use an if statement. However, if you try to use only an else statement, then you will receive the error SyntaxError: Unexpected token else. You’ll see this error because else statements need an if statement in order to work. You can’t have an else statement without first having an if statement.
+
+Operator	Meaning	Example	How it works
+&&	Logical AND	value1 && value2	Returns true if both value1 and value2 evaluate to true.
+||	Logical OR	value1 || value2	Returns true if either value1 or value2 (or even both!) evaluates to true.
+!	Logical NOT	!value1	Returns the opposite of value1. If value1 is true, then !value1 is false.
+
+&& (AND)
+A	B	A && B
+true	true	true
+true	false	false
+false	true	false
+false	false	false
+|| (OR)
+A	B	A || B
+true	true	true
+true	false	true
+false	true	true
+false	false	false
+
+
+the Boolean value false
+the null type
+the undefined type
+the number 0
+the empty string ""
+the odd value NaN (stands for "not a number", check out the
+
+
+true
+42
+"pizza"
+"0"
+"null"
+"undefined"
+{}
+[]
+
+1. Conditional Statement
+
+Used to make decisions in code. Runs a block of code only if a certain condition is true.
+
+2. if Statement
+
+Checks a condition; if it’s true, the code inside executes.
+
+if (x > 10) {
+  console.log("x is greater than 10");
+}
+
+3. if...else Statement
+
+Provides an alternative if the condition is false.
+
+if (x > 10) {
+  console.log("Greater");
+} else {
+  console.log("Not greater");
+}
+
+4. else if Statement
+
+Used when multiple conditions need to be checked.
+
+if (x > 10) {
+  console.log("Greater");
+} else if (x === 10) {
+  console.log("Equal");
+} else {
+  console.log("Smaller");
+}
+
+5. Logical Operators
+
+Used to combine conditions.
+
+&& → Logical AND (both must be true)
+
+|| → Logical OR (at least one must be true)
+
+! → Logical NOT (negates a condition)
+
+if (age > 18 && hasID) console.log("Allowed");
+if (isStudent || isMember) console.log("Discount");
+
+6. Advanced Conditional
+
+Combining multiple checks or nesting conditionals for more complex logic.
+
+if ((age > 18 && hasID) || isVIP) {
+  console.log("Access granted");
+}
+
+7. Truthy and Falsy
+
+Truthy → Values considered true in condition ("hello", 1, [], {})
+
+Falsy → Values considered false (0, "", null, undefined, NaN, false)
+
+if ("") console.log("Runs"); // ❌ won’t run
+if ("Hello") console.log("Runs"); // ✅ runs
+
+8. Ternary Operator (?:)
+
+Short form of if...else.
+
+let result = age > 18 ? "Adult" : "Minor";
+
+9. switch Statement
+
+Alternative to multiple else if. Compares a value against different cases.
+
+switch (day) {
+  case "Mon": console.log("Start"); break;
+  case "Fri": console.log("Weekend soon"); break;
+  default: console.log("Normal day");
+}
+
+10. Falling Through in Switch
+
+If break is not used, code continues into the next case.
+
+switch (x) {
+  case 1:
+  case 2:
+    console.log("One or Two"); 
+    break;
+}
